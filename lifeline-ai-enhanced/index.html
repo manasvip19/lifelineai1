@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LifeLine AI | National Emergency Intelligence Network</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(
+135deg,
+#020617,
+#0f172a,
+#1e293b
+);
+color:white;
+overflow-x:hidden;
+min-height:100vh;
+}
+
+.hero{
+padding-top:80px;
+padding-bottom:60px;
+text-align:center;
+}
+
+.hero h1{
+font-size:4rem;
+font-weight:800;
+}
+
+.hero p{
+font-size:1.2rem;
+color:#cbd5e1;
+max-width:800px;
+margin:auto;
+}
+
+.glass{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(16px);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:30px;
+padding:30px;
+box-shadow:0 10px 40px rgba(0,0,0,.35);
+}
+
+.feature-card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(16px);
+border-radius:25px;
+padding:25px;
+height:100%;
+transition:.3s;
+}
+
+.feature-card:hover{
+transform:translateY(-8px);
+}
+
+.stats-card{
+background:white;
+color:black;
+border-radius:25px;
+padding:20px;
+text-align:center;
+font-weight:600;
+}
+
+.form-control,
+.form-select{
+padding:14px;
+border-radius:15px;
+border:none;
+}
+
+.btn-emergency{
+width:100%;
+padding:16px;
+border:none;
+border-radius:15px;
+background:linear-gradient(
+135deg,
+#ef4444,
+#dc2626
+);
+color:white;
+font-weight:700;
+font-size:18px;
+}
+
+.btn-emergency:hover{
+opacity:.95;
+}
+
+.badge-live{
+background:#ef4444;
+padding:10px 15px;
+border-radius:50px;
+font-size:14px;
+}
+
+.footer{
+padding:40px;
+text-align:center;
+color:#94a3b8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HERO -->
+
+<section class="hero">
+
+<span class="badge-live">
+🔴 LIVE EMERGENCY NETWORK
+</span>
+
+<h1 class="mt-4">
+🚑 LifeLine AI
+</h1>
+
+<h3 class="mb-4">
+National Emergency Intelligence Network for India
+</h3>
+
+<p>
+AI-powered emergency response platform that helps citizens discover nearby hospitals,
+receive emergency guidance, optimize routes, and improve emergency decision making in real time.
+</p>
+
+</section>
+
+<!-- FEATURES -->
+
+<div class="row g-4 mb-5">
+
+<div class="col-md-3">
+
+<div class="feature-card">
+
+<h3>🏥</h3>
+
+<h5>Hospital Intelligence</h5>
+
+<p>
+Discover nearby hospitals and healthcare facilities instantly.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature-card">
+
+<h3>🚑</h3>
+
+<h5>Ambulance Intelligence</h5>
+
+<p>
+Assign nearest emergency vehicle and estimate arrival time.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature-card">
+
+<h3>🛣️</h3>
+
+<h5>Route Intelligence</h5>
+
+<p>
+Find the fastest emergency route using AI-powered recommendations.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="feature-card">
+
+<h3>🌦️</h3>
+
+<h5>Weather Intelligence</h5>
+
+<p>
+Assess environmental conditions and emergency risks.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- STATS -->
+
+<div class="row g-4 mb-5">
+
+<div class="col-md-3">
+<div class="stats-card">
+<h2>50K+</h2>
+<p>Hospitals Indexed</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="stats-card">
+<h2>3200+</h2>
+<p>Ambulances</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="stats-card">
+<h2>28</h2>
+<p>States Covered</p>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="stats-card">
+<h2>24x7</h2>
+<p>Emergency Support</p>
+</div>
+</div>
+
+</div>
+
+<!-- FORM -->
+
+<div class="row justify-content-center">
+
+<div class="col-lg-8">
+
+<div class="glass">
+
+<h2 class="text-center mb-4">
+🚨 Emergency Assistance Request
+</h2>
+
+<form action="/predict" method="POST">
+
+<input
+type="hidden"
+name="latitude"
+id="latitude">
+
+<input
+type="hidden"
+name="longitude"
+id="longitude">
+
+<div class="mb-3">
+
+<label class="form-label">
+Patient Name
+</label>
+
+<input
+type="text"
+name="name"
+class="form-control"
+placeholder="Enter patient name"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Emergency Type
+</label>
+
+<select
+name="emergency"
+class="form-select">
+
+<option>Heart Attack</option>
+<option>Stroke</option>
+<option>Accident</option>
+<option>Burn Injury</option>
+<option>General Emergency</option>
+
+</select>
+
+</div>
+
+<div class="mb-4">
+
+<label class="form-label">
+Current Location
+</label>
+
+<input
+type="text"
+class="form-control"
+id="locationDisplay"
+placeholder="Detecting GPS..."
+readonly>
+
+</div>
+
+<button
+type="submit"
+class="btn-emergency">
+
+🚑 Generate Emergency Response
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<div class="footer">
+
+<h5>🚑 LifeLine AI</h5>
+
+<p>
+Every Second Matters • Every Route Matters • Every Life Matters
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+navigator.geolocation.getCurrentPosition(
+
+function(position){
+
+document.getElementById("latitude").value =
+position.coords.latitude;
+
+document.getElementById("longitude").value =
+position.coords.longitude;
+
+document.getElementById("locationDisplay").value =
+"GPS Location Detected";
+
+},
+
+function(){
+
+document.getElementById("locationDisplay").value =
+"Location Access Denied";
+
+}
+
+);
+
+</script>
+
+</body>
+</html>

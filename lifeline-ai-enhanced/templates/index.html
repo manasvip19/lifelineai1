@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LifeLine AI | National Emergency Intelligence Platform</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar-custom">
+
+<div class="logo">
+🚨 LifeLine AI
+</div>
+
+<div class="nav-links">
+
+<a href="#platform">Platform</a>
+<a href="#dashboard">Command Center</a>
+<a href="#emergency">Emergency</a>
+
+</div>
+
+<a href="/dashboard" class="nav-btn">
+National Dashboard
+</a>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+
+<div class="badge-live">
+
+<span>🟢 LIVE</span>
+
+India Emergency Network Active
+
+</div>
+
+<h1>
+
+India's Next Generation
+Emergency Intelligence Platform
+
+</h1>
+
+<p>
+
+AI-powered emergency prediction,
+ambulance optimization,
+hospital intelligence,
+disaster monitoring,
+and life-saving response automation.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#emergency"
+class="btn-primary-custom">
+
+Launch Emergency
+
+</a>
+
+<a href="#platform"
+class="btn-secondary-custom">
+
+Explore Platform
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats-section">
+
+<div class="stat-card">
+
+<h2>50K+</h2>
+
+<p>Hospitals Connected</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>3200+</h2>
+
+<p>Ambulances Tracked</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>28</h2>
+
+<p>States Covered</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>24/7</h2>
+
+<p>AI Monitoring</p>
+
+</div>
+
+</section>
+
+<!-- PLATFORM -->
+
+<section
+id="platform"
+class="platform-section">
+
+<h2>
+
+National Emergency Ecosystem
+
+</h2>
+
+<div class="platform-grid">
+
+<div class="feature-panel">
+
+<i class="fa-solid fa-brain"></i>
+
+<h3>AI Medical Copilot</h3>
+
+<p>
+
+Gemini-powered emergency guidance
+for patients and responders.
+
+</p>
+
+</div>
+
+<div class="feature-panel">
+
+<i class="fa-solid fa-truck-medical"></i>
+
+<h3>Smart Ambulance Dispatch</h3>
+
+<p>
+
+AI selects the nearest and fastest
+ambulance automatically.
+
+</p>
+
+</div>
+
+<div class="feature-panel">
+
+<i class="fa-solid fa-hospital"></i>
+
+<h3>Hospital Intelligence</h3>
+
+<p>
+
+Real-time ranking of hospitals
+based on distance, beds,
+and treatment capability.
+
+</p>
+
+</div>
+
+<div class="feature-panel">
+
+<i class="fa-solid fa-cloud-bolt"></i>
+
+<h3>Disaster Monitoring</h3>
+
+<p>
+
+Weather-aware emergency routing
+with predictive disaster alerts.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- COMMAND CENTER -->
+
+<section
+id="dashboard"
+class="dashboard-preview">
+
+<h2>
+
+National Command Center
+
+</h2>
+
+<div class="dashboard-mockup">
+
+<div class="dashboard-card">
+
+<span>Active Emergencies</span>
+
+<h3>1248</h3>
+
+</div>
+
+<div class="dashboard-card">
+
+<span>Response Efficiency</span>
+
+<h3>96%</h3>
+
+</div>
+
+<div class="dashboard-card">
+
+<span>Ambulances</span>
+
+<h3>3200</h3>
+
+</div>
+
+<div class="dashboard-card">
+
+<span>Hospitals</span>
+
+<h3>50000</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EMERGENCY FORM -->
+
+<section
+id="emergency"
+class="emergency-section">
+
+<h2>
+
+Emergency Request Portal
+
+</h2>
+
+<div class="emergency-container">
+
+<form action="/predict" method="POST">
+
+<input
+type="hidden"
+name="latitude"
+id="latitude">
+
+<input
+type="hidden"
+name="longitude"
+id="longitude">
+
+<input
+type="text"
+name="name"
+placeholder="Patient Name"
+required>
+
+<select
+name="emergency">
+
+<option>
+Heart Attack
+</option>
+
+<option>
+Stroke
+</option>
+
+<option>
+Accident
+</option>
+
+<option>
+Burn Injury
+</option>
+
+<option>
+Poisoning
+</option>
+
+<option>
+General Emergency
+</option>
+
+</select>
+
+<div
+style="
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+">
+
+<button
+type="button"
+onclick="startVoice()">
+
+🎤 Voice SOS
+
+</button>
+
+<button
+type="submit">
+
+🚨 Launch Emergency Response
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- AI FEATURES -->
+
+<section
+class="platform-section">
+
+<h2>
+
+AI Response Pipeline
+
+</h2>
+
+<div class="platform-grid">
+
+<div class="feature-panel">
+
+<h3>
+
+1. SOS Detection
+
+</h3>
+
+<p>
+
+Emergency detected via
+voice, web, mobile,
+or command center.
+
+</p>
+
+</div>
+
+<div class="feature-panel">
+
+<h3>
+
+2. AI Triage
+
+</h3>
+
+<p>
+
+Emergency severity calculated
+instantly by LifeLine AI.
+
+</p>
+
+</div>
+
+<div class="feature-panel">
+
+<h3>
+
+3. Smart Allocation
+
+</h3>
+
+<p>
+
+Best hospital and ambulance
+selected automatically.
+
+</p>
+
+</div>
+
+<div class="feature-panel">
+
+<h3>
+
+4. Response Tracking
+
+</h3>
+
+<p>
+
+Live ambulance monitoring,
+ETA prediction,
+and route intelligence.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>
+
+LifeLine AI
+
+</h3>
+
+<p>
+
+National Emergency Intelligence Platform
+
+</p>
+
+<p>
+
+Built for Hackathons,
+Disaster Response,
+and Smart Healthcare Systems.
+
+</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+<script src="{{ url_for('static', filename='js/voice.js') }}"></script>
+
+<button id="chat-toggle" class="chat-fab">
+🤖
+</button>
+
+<div id="chatbot-container" class="chatbot-container">
+
+    <div class="chat-header">
+
+        <div>LifeLine AI Assistant</div>
+
+        <button id="chat-close">✕</button>
+
+    </div>
+
+    <div id="chat-messages"></div>
+
+    <div class="chat-footer">
+
+        <input
+            type="text"
+            id="chat-input"
+            placeholder="Ask anything..."
+        >
+
+        <button id="chat-send">
+            Send
+        </button>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/chatbot.js') }}"></script>
+
+</body>
+</html>
